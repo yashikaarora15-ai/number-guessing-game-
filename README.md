@@ -16,5 +16,8 @@ A simple Python console-based number guessing game.
 - Random module
 - User input
 
+## Update
+Minor cleanup and repo restructuring.
+
 ## Author
 Yashika Arora
